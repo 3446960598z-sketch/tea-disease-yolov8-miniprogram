@@ -1,0 +1,32 @@
+# Python cache and environments
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE and local WeChat config
+.idea/
+.vscode/
+project.private.config.json
+
+# Training and inference outputs
+runs/
+output/
+client_results/
+*.log
+
+# Large local media / temporary samples
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Dataset cache and generated build artifacts
+*.cache
+build/
+dist/
+
+# OS files
+.DS_Store
+Thumbs.db
